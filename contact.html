@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Popula Gadgets</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 3rem;
+            padding: 4rem 5%;
+        }
+
+        .contact-form {
+            background-color: var(--surface-dark);
+            padding: 2.5rem;
+            border-radius: 15px;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #334155;
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            border-radius: 8px;
+            outline: none;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: var(--primary-accent);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            min-height: 400px;
+            border-radius: 15px;
+            border: none;
+        }
+
+        .contact-info {
+            margin-bottom: 2rem;
+        }
+
+        .contact-info p {
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+        }
+
+        .contact-info i {
+            color: var(--primary-accent);
+            margin-right: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Popula Gadgets</div>
+        <div class="hamburger"><i class="fa-solid fa-bars"></i></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </header>
+
+    <h2 class="section-title">Get in Touch</h2>
+
+    <section class="contact-grid">
+        <div>
+            <div class="contact-info">
+                <p><i class="fa-solid fa-location-dot"></i> 2-Lane Traffic Light by Oron Road, Uyo, Akwa Ibom State,
+                    Nigeria</p>
+                <p><i class="fa-solid fa-phone"></i> 08082636104</p>
+                <p><i class="fa-solid fa-envelope"></i> populagadgets@gmail.com</p>
+            </div>
+
+            <form id="contact-form" class="contact-form" action="https://formspree.io/f/xjgawqno" method="POST">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="How can we help you?"
+                        required></textarea>
+                </div>
+                <button type="submit" class="btn" style="width: 100%; border: none; cursor: pointer;">Send
+                    Message</button>
+
+                <p id="form-status" style="margin-top: 1rem; text-align: center; font-weight: 600;"></p>
+            </form>
+        </div>
+
+        <div class="map-container">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.2201977755866!2d7.9252!3d5.0346!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x105d5ba38e1a1b89%3A0x6a2c2dfc83307cc0!2sOron%20Rd%2C%20Uyo%2C%20Akwa%20Ibom!5e0!3m2!1sen!2sng!4v1680000000000!5m2!1sen!2sng"
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

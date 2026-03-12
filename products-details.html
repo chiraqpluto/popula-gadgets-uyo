@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iPhone 14 Pro Details | Popula Gadgets</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .product-details {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 3rem;
+            padding: 4rem 5%;
+            align-items: center;
+        }
+
+        .product-image {
+            flex: 1;
+            min-width: 300px;
+            background-color: var(--surface-dark);
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .product-image img {
+            width: 100%;
+            max-width: 400px;
+            object-fit: contain;
+        }
+
+        .product-info {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .product-info h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary-accent);
+        }
+
+        .price-tag {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+        }
+
+        .specs-list {
+            margin-bottom: 2rem;
+        }
+
+        .specs-list li {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid var(--surface-dark);
+            display: flex;
+            justify-content: space-between;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Popula Gadgets</div>
+        <div class="hamburger"><i class="fa-solid fa-bars"></i></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </header>
+
+    <section class="product-details">
+        <div class="product-image">
+            <img src="images/iphone14.png" alt="iPhone 14 Pro">
+        </div>
+        <div class="product-info">
+            <h2>iPhone 14 Pro</h2>
+            <div class="price-tag">₦ 850,000</div>
+            <p style="color: var(--text-muted); margin-bottom: 2rem;">A magical new way to interact with iPhone.
+                Groundbreaking safety features designed to save lives. An innovative 48MP camera for mind-blowing
+                detail.</p>
+
+            <ul class="specs-list">
+                <li><strong>Storage:</strong> <span>128GB / 256GB / 512GB</span></li>
+                <li><strong>Color:</strong> <span>Deep Purple, Space Black</span></li>
+                <li><strong>Display:</strong> <span>6.1" Super Retina XDR OLED</span></li>
+                <li><strong>Battery:</strong> <span>Up to 23 hours video playback</span></li>
+                <li><strong>Condition:</strong> <span>Brand New / UK Used</span></li>
+            </ul>
+
+            <a href="https://wa.me/2348082636104?text=Hello%20Popula%20Gadgets,%20I%20want%20to%20order%20the%20iPhone%2014%20Pro"
+                target="_blank" class="btn btn-whatsapp" style="padding: 1rem; font-size: 1.1rem;">
+                <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
